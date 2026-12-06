@@ -13,8 +13,8 @@ Compose sets `LDA_ACCEPT_NOTICE=1` to accept that notice for automation.
    Made for CMS 13 sites. Not tested with CMS 12.
    Local Find listens on port 8088. Made for CMS 12 sites that use Search & Navigation.
    Initial startup downloads and verifies the service releases from GitHub.
-   All three services must answer `/health`;
-   Compose reports the image healthcheck.
+   If `GH_TOKEN` is set on the host, the CLI uses it for release downloads.
+   All three services must answer `/health`; Compose reports the image healthcheck.
 
 3. For a CMS 13 site running on this host, open the Graph tenant and copy its
    **Connect** settings into `appsettings.Development.json`, with
