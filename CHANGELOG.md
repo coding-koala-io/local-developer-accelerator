@@ -4,6 +4,15 @@ Not affiliated with or endorsed by Optimizely.
 
 ## [Unreleased]
 
+## [1.5.0] - 2026-12-07
+
+### Added
+- `lda install find` and `lda run find` install and run LDA Local Find (port 8088, service LdaFind) from its GitHub releases, like Local Graph and Local Assets. Local Find is made for CMS 12 sites that use Search & Navigation.
+- The tray, the Docker image and `compose.yml` include Local Find; the Docker image exposes port 8088.
+
+### Changed
+- The README and help show each tool with its own CMS line: Local Graph and Local Assets are made for CMS 13 sites; Local Find is made for CMS 12 sites that use Search & Navigation.
+
 ## [1.4.0] - 2026-11-18
 
 ### Added
